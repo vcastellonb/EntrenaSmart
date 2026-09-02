@@ -1,0 +1,8 @@
+# Archivos del sistema operativo — nunca aportan nada al proyecto
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Carpetas de configuración de editor que no hay que compartir entre computadores
+.vscode/*
+!.vscode/extensions.json
