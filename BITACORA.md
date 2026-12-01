@@ -99,3 +99,18 @@ Utilizamos ChatGPT para apoyarnos con la programación, simplificar el código, 
 - Terminar de comprobar el funcionamiento de los archivos separados.
 - Registrar los aportes individuales.
 - Preparar el informe y la presentación.
+
+
+## 30/11/2026 - Corrección después de la presentación
+
+Después de la presentación, el profesor nos indicó
+que debíamos reorganizar las carpetas del proyecto.
+
+Creamos una carpeta llamada examen e integramos todo
+el código en un solo sketch.js, separando mediante
+comentarios la parte correspondiente a cada integrante.
+
+Mantuvimos el funcionamiento original del dashboard
+y el archivo fuentes.js entregado por el profesor.
+
+Ademas, agregar que el contenido de los trabajos anteriores para el certamen uno, dos y tres que habia en la carpeta de cada integrante, fueron eliminados, ya que, como grupo al entender mal el estructuramiento de carpetas, eliminamos el trabajo que habia y pusimos el que ahora esta comentado. Porfavor tener eso en cuenta al momento de corregir nuestro examen, muchas gracias.

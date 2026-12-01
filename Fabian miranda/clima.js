@@ -1,7 +1,7 @@
 
 // Fuente de clima y calibración
 
-let usarClimaSimulado = false;
+/*let usarClimaSimulado = false;
 
 let direccionClima =
   "https://api.open-meteo.com/v1/forecast" +
@@ -87,3 +87,4 @@ function nivelClima(t) {
 
   return 0;
 }
+*/

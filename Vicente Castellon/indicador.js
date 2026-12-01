@@ -1,10 +1,10 @@
 
 // Estado de fuentes, indicador y recomendación
 
-let puntaje = null;
+/*let puntaje = null;
 
 
-// Estado de las fuentes
+// Estado de las fuentes y calcular indicie
 
 function estadoFuente(nombre, dato, simulada, vieja, limite) {
 
@@ -34,7 +34,7 @@ function estadoFuente(nombre, dato, simulada, vieja, limite) {
 }
 
 
-// Cruce de las dos fuentes
+// Cruce de las dos fuentes / suma de los ajustes de clima y aire calibrados
 
 function calcularIndicador() {
 
@@ -49,7 +49,7 @@ function calcularIndicador() {
 
   return constrain(resultado, 0, 100);
 }
-
+f
 
 // Recomendación final
 
@@ -68,4 +68,4 @@ function recomendar() {
   }
 
   return "Mantener el plan previsto";
-}
+}*/

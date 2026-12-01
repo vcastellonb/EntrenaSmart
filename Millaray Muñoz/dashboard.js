@@ -1,6 +1,6 @@
 
 // Diseño del dashboard
-function textoNivel(n) {
+/*function textoNivel(n) {
   if (n === 1) return "alto";
   if (n === 0.5) return "moderado";
   return "bajo";
@@ -90,4 +90,4 @@ function dibujarPie() {
   panel(30, 595, 900, 45);
   escribir("1-3 Clima | 4-6 Aire | F/G Sin datos | V/B Dato viejo | R Volver a real", 50, 623, 15, color(220));
 }
-
+*/

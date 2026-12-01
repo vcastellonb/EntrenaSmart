@@ -1,7 +1,7 @@
 
 // Fuente de calidad del aire y calibración
 
-let usarAireSimulado = false;
+/*let usarAireSimulado = false;
 
 let direccionAire =
   "https://air-quality-api.open-meteo.com/v1/air-quality" +
@@ -86,4 +86,4 @@ function nivelAire(a) {
   }
 
   return 0;
-}
+} */
